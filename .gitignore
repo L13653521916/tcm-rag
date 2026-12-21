@@ -1,0 +1,9 @@
+backend/.env
+backend/venv/
+backend/tcm_rag.db
+backend/__pycache__/
+backend/**/__pycache__/
+indexes/
+frontend/node_modules/
+frontend/dist/
+.idea/

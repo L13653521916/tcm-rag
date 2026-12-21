@@ -1,0 +1,1123 @@
+{
+  "engine": "ragas",
+  "ragas_version": "0.4.3",
+  "total": 55,
+  "dataset_total": 55,
+  "eval_limit": 0,
+  "faithfulness": 0.9364,
+  "context_precision": 0.5901,
+  "context_recall": 0.6818,
+  "note": "使用 RAGAS 标准指标；当前评估 55/55 条。可在 .env 设置 EVAL_SAMPLE_LIMIT=0 评估全部（耗时较长）。",
+  "samples": [
+    {
+      "id": "q001",
+      "category": "古籍",
+      "question": "太阳中风的主要证候是什么？",
+      "answer": "根据上下文，太阳中风的主要证候是：发热，汗出，恶风，脉缓。",
+      "ground_truth": "发热，汗出，恶风，脉缓。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "温病学卫气营血",
+        "中药学解表药"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q002",
+      "category": "古籍",
+      "question": "桂枝汤由哪些药物组成？",
+      "answer": "根据上下文，桂枝汤由**桂枝、芍药、甘草、生姜、大枣**组成。",
+      "ground_truth": "桂枝、芍药、甘草、生姜、大枣。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "case_001",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q003",
+      "category": "古籍",
+      "question": "麻黄汤主治什么证候？",
+      "answer": "根据上下文，麻黄汤主治**太阳病表实无汗证**，具体表现为：头痛发热，身疼腰痛，骨节疼痛，恶风无汗而喘。",
+      "ground_truth": "太阳病，头痛发热，身疼腰痛，骨节疼痛，恶风无汗而喘。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "case_001"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q004",
+      "category": "古籍",
+      "question": "苓桂术甘汤主治什么？",
+      "answer": "根据上下文，苓桂术甘汤主治：**病痰饮，心下悸，胸胁支满，目眩**（或痰饮停聚导致的心下悸）。",
+      "ground_truth": "病痰饮，心下悸，胸胁支满，目眩。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "case_002",
+        "伤寒论阳明病",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q005",
+      "category": "古籍",
+      "question": "五苓散的主治证候是什么？",
+      "answer": "根据给定上下文，五苓散的主治证候是：小便不利，渴欲饮水，或渴欲饮水、水入则吐（水逆）。",
+      "ground_truth": "小便不利，渴欲饮水，或水入则吐，名曰水逆。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "温病学卫气营血",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q006",
+      "category": "教材",
+      "question": "温病卫分证的临床表现有哪些？",
+      "answer": "根据给定上下文，未提及温病卫分证的临床表现。（注：上下文中仅提供了温病“气分热盛”的临床表现）。",
+      "ground_truth": "发热，微恶风寒，头痛，咳嗽，咽痛，舌边尖红，苔薄白，脉浮数。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "case_004"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q007",
+      "category": "教材",
+      "question": "气分证的代表方有哪些？",
+      "answer": "根据给定上下文，气分证（气分热盛/气分大热）的代表方是**白虎汤**（或白虎汤加减）。",
+      "ground_truth": "白虎汤、竹叶石膏汤。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "黄帝内经阴阳",
+        "温病学卫气营血",
+        "黄帝内经阴阳",
+        "case_004"
+      ],
+      "faithfulness": 0.0,
+      "context_precision": 0.25,
+      "context_recall": 0.5
+    },
+    {
+      "id": "q008",
+      "category": "教材",
+      "question": "麻黄的性味归经和功效是什么？",
+      "answer": "根据给定上下文，未提及麻黄的性味归经和具体功效。上下文中仅说明麻黄汤主治表实无汗，且有汗者忌用麻黄。",
+      "ground_truth": "辛微苦温，归肺膀胱经；发汗解表，宣肺平喘，利水消肿。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "伤寒论太阳病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    }
+  ],
+  "per_sample": [
+    {
+      "id": "q001",
+      "category": "古籍",
+      "question": "太阳中风的主要证候是什么？",
+      "answer": "根据上下文，太阳中风的主要证候是：发热，汗出，恶风，脉缓。",
+      "ground_truth": "发热，汗出，恶风，脉缓。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "温病学卫气营血",
+        "中药学解表药"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q002",
+      "category": "古籍",
+      "question": "桂枝汤由哪些药物组成？",
+      "answer": "根据上下文，桂枝汤由**桂枝、芍药、甘草、生姜、大枣**组成。",
+      "ground_truth": "桂枝、芍药、甘草、生姜、大枣。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "case_001",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q003",
+      "category": "古籍",
+      "question": "麻黄汤主治什么证候？",
+      "answer": "根据上下文，麻黄汤主治**太阳病表实无汗证**，具体表现为：头痛发热，身疼腰痛，骨节疼痛，恶风无汗而喘。",
+      "ground_truth": "太阳病，头痛发热，身疼腰痛，骨节疼痛，恶风无汗而喘。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "case_001"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q004",
+      "category": "古籍",
+      "question": "苓桂术甘汤主治什么？",
+      "answer": "根据上下文，苓桂术甘汤主治：**病痰饮，心下悸，胸胁支满，目眩**（或痰饮停聚导致的心下悸）。",
+      "ground_truth": "病痰饮，心下悸，胸胁支满，目眩。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "case_002",
+        "伤寒论阳明病",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q005",
+      "category": "古籍",
+      "question": "五苓散的主治证候是什么？",
+      "answer": "根据给定上下文，五苓散的主治证候是：小便不利，渴欲饮水，或渴欲饮水、水入则吐（水逆）。",
+      "ground_truth": "小便不利，渴欲饮水，或水入则吐，名曰水逆。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "温病学卫气营血",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q006",
+      "category": "教材",
+      "question": "温病卫分证的临床表现有哪些？",
+      "answer": "根据给定上下文，未提及温病卫分证的临床表现。（注：上下文中仅提供了温病“气分热盛”的临床表现）。",
+      "ground_truth": "发热，微恶风寒，头痛，咳嗽，咽痛，舌边尖红，苔薄白，脉浮数。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "case_004"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q007",
+      "category": "教材",
+      "question": "气分证的代表方有哪些？",
+      "answer": "根据给定上下文，气分证（气分热盛/气分大热）的代表方是**白虎汤**（或白虎汤加减）。",
+      "ground_truth": "白虎汤、竹叶石膏汤。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "黄帝内经阴阳",
+        "温病学卫气营血",
+        "黄帝内经阴阳",
+        "case_004"
+      ],
+      "faithfulness": 0.0,
+      "context_precision": 0.25,
+      "context_recall": 0.5
+    },
+    {
+      "id": "q008",
+      "category": "教材",
+      "question": "麻黄的性味归经和功效是什么？",
+      "answer": "根据给定上下文，未提及麻黄的性味归经和具体功效。上下文中仅说明麻黄汤主治表实无汗，且有汗者忌用麻黄。",
+      "ground_truth": "辛微苦温，归肺膀胱经；发汗解表，宣肺平喘，利水消肿。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "伤寒论太阳病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q009",
+      "category": "教材",
+      "question": "薄荷为什么不宜久煎？",
+      "answer": "根据给定上下文，未提及薄荷及其不宜久煎的相关信息，无法回答该问题。",
+      "ground_truth": "含挥发性成分，后下为宜，久煎易散失。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "本草纲目人参",
+        "方剂学清热剂",
+        "本草纲目人参",
+        "黄帝内经阴阳",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q010",
+      "category": "医案",
+      "question": "感冒误汗医案中患者为何不宜再用麻黄汤？",
+      "answer": "根据上下文，患者不宜再用麻黄汤的原因如下：\n\n1. **已致表虚漏汗**：患者初诊误用麻黄汤发汗太过，已导致表虚漏汗（现症仍汗出、恶风）。\n2. **证型不符**：麻黄汤主治“表实无汗”，而患者目前辨证为“太阳中风，表虚有汗”。\n3. **有汗忌麻黄**：中医原则“有汗者忌麻黄”，不可再用峻汗之剂，否则会导致过汗伤阴或漏汗亡阳。",
+      "ground_truth": "已大汗不止，表虚漏汗，属太阳中风表虚，当改桂枝汤类方。",
+      "expected_doc": "感冒误汗医案",
+      "retrieved_doc_ids": [
+        "case_001",
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "方剂学清热剂",
+        "中药学解表药",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q011",
+      "category": "医案",
+      "question": "痰饮心悸医案的主方是什么？",
+      "answer": "痰饮心悸医案的主方是**苓桂术甘汤合半夏厚朴汤**。",
+      "ground_truth": "苓桂术甘汤合半夏厚朴汤。",
+      "expected_doc": "痰饮心悸医案",
+      "retrieved_doc_ids": [
+        "case_002",
+        "金匮要略痰饮",
+        "金匮要略痰饮",
+        "温病学卫气营血",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.8333,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q012",
+      "category": "古籍",
+      "question": "《黄帝内经》如何定义阴阳？",
+      "answer": "根据上下文，《黄帝内经》对阴阳的定义为：“阴阳者，天地之道也，万物之纲纪，变化之父母，生杀之本始，神明之府也。”",
+      "ground_truth": "阴阳者，天地之道也，万物之纲纪，变化之父母，生杀之本始，神明之府也。",
+      "expected_doc": "黄帝内经阴阳",
+      "retrieved_doc_ids": [
+        "黄帝内经阴阳",
+        "黄帝内经阴阳",
+        "黄帝内经阴阳",
+        "黄帝内经阴阳",
+        "针灸学足三里",
+        "中医诊断学舌诊",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q013",
+      "category": "古籍",
+      "question": "桂枝汤与麻黄汤如何区分使用？",
+      "answer": "桂枝汤与麻黄汤的区分使用主要在于辨明“有汗”与“无汗”：\n\n1. **桂枝汤**：主治**表虚有汗**（症见恶风、汗出、脉缓等）。**无汗者忌单用**。\n2. **麻黄汤**：主治**表实无汗**（症见头痛发热、身疼腰痛、骨节疼痛、恶风无汗而喘等）。**有汗者忌用**。\n\n**注意事项**：二者不可混用，必须明辨有汗无汗，不可一见发热就盲目使用麻黄汤发汗，以免发汗太过导致漏汗亡阳。",
+      "ground_truth": "桂枝汤治表虚有汗，麻黄汤治表实无汗；有汗忌麻黄，无汗忌单用桂枝。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "case_001",
+        "伤寒论太阳病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q014",
+      "category": "教材",
+      "question": "营分证的主要病机是什么？",
+      "answer": "根据给定的上下文，未提及营分证的主要病机。",
+      "ground_truth": "热邪内陷营分，灼伤营阴，心神被扰。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "中药学解表药"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q015",
+      "category": "古籍",
+      "question": "痰饮病治疗的大法是什么？",
+      "answer": "痰饮病治疗的大法是**温化水饮**（或温阳化饮）。",
+      "ground_truth": "温化水饮，忌过用寒凉克伐。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "金匮要略痰饮",
+        "case_002",
+        "温病学卫气营血",
+        "金匮要略痰饮",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 0.5,
+      "context_precision": 0.7556,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q016",
+      "category": "古籍",
+      "question": "阳明病的提纲是什么？",
+      "answer": "根据给定上下文，未提及阳明病的提纲。",
+      "ground_truth": "阳明之为病，胃家实是也。",
+      "expected_doc": "伤寒论阳明病",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "黄帝内经阴阳",
+        "case_003",
+        "温病学卫气营血",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q017",
+      "category": "古籍",
+      "question": "白虎汤由哪些药物组成？",
+      "answer": "根据上下文，白虎汤由**石膏、知母、甘草、粳米**组成（注：上下文医案处方为“白虎汤加竹叶”，故包含此四味基础药物及加味的竹叶）。",
+      "ground_truth": "知母、石膏、甘草、粳米。",
+      "expected_doc": "伤寒论阳明病",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "case_004",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.3333,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q018",
+      "category": "古籍",
+      "question": "大承气汤适用于什么证候？",
+      "answer": "根据给定上下文，大承气汤适用于**阳明腑实证**（或阳明病，燥屎内结）。\n\n具体证候表现为：潮热，大便硬（便秘），腹满硬痛拒按，口渴引饮，舌红苔黄厚燥，脉沉实。其病机为邪热入里，与糟粕结于肠腑，腑气不通。",
+      "ground_truth": "阳明病潮热，大便硬，腹满痛，手按之硬，脉沉实。",
+      "expected_doc": "伤寒论阳明病",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "case_003",
+        "伤寒论阳明病",
+        "方剂学清热剂",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q019",
+      "category": "古籍",
+      "question": "白虎汤禁用于什么情况？",
+      "answer": "根据上下文，白虎汤禁用于以下情况：\n1. **表证未解或里寒者**；\n2. **表热里寒者**（上下文中亦表述为不可误用于**表寒里热**）。",
+      "ground_truth": "表证未解或里寒者，不可妄用。",
+      "expected_doc": "伤寒论阳明病",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "case_004",
+        "伤寒论阳明病",
+        "case_002",
+        "金匮要略痰饮",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q020",
+      "category": "古籍",
+      "question": "人参的主要功效有哪些？",
+      "answer": "根据给定上下文，人参的主要功效包括：\n\n1. **总体功效**：补五脏，安精神，定魂魄，止惊悸，除邪气，明目，开心益智。久服轻身延年。\n2. **不同品类侧重**：生晒参偏补气养阴；红参温补力强；西洋参偏清热养阴。",
+      "ground_truth": "补五脏，安精神，定魂魄，止惊悸，除邪气，明目，开心益智。",
+      "expected_doc": "本草纲目人参",
+      "retrieved_doc_ids": [
+        "本草纲目人参",
+        "中药学解表药",
+        "本草纲目人参",
+        "温病学卫气营血",
+        "本草纲目人参",
+        "伤寒论太阳病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.2,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q021",
+      "category": "古籍",
+      "question": "人参不宜与何药同用？",
+      "answer": "根据上下文，人参不宜与**藜芦**、**莱菔子**同用，也不宜与**茶叶**同服。",
+      "ground_truth": "不宜与藜芦同用；恶莱菔子。",
+      "expected_doc": "本草纲目人参",
+      "retrieved_doc_ids": [
+        "本草纲目人参",
+        "本草纲目人参",
+        "方剂学清热剂",
+        "本草纲目人参",
+        "伤寒论太阳病",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q022",
+      "category": "教材",
+      "question": "白虎汤在方剂学中的功用是什么？",
+      "answer": "根据给定上下文，白虎汤的功用是**清热生津**（或清泄里热、治气分大热）。",
+      "ground_truth": "清热生津。",
+      "expected_doc": "方剂学清热剂",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "温病学卫气营血",
+        "case_004",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 0.6667,
+      "context_precision": 0.75,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q023",
+      "category": "教材",
+      "question": "清营汤主治什么证？",
+      "answer": "根据给定上下文，未提及清营汤的相关信息。",
+      "ground_truth": "热入营分证，身热夜甚，心烦不寐，时有谵语，斑疹隐隐。",
+      "expected_doc": "方剂学清热剂",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q024",
+      "category": "教材",
+      "question": "黄连解毒汤的组成是什么？",
+      "answer": "根据给定上下文，未提及黄连解毒汤的组成。",
+      "ground_truth": "黄连、黄芩、黄柏、栀子。",
+      "expected_doc": "方剂学清热剂",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q025",
+      "category": "教材",
+      "question": "淡白舌主什么病证？",
+      "answer": "根据上下文，淡白舌（舌色较正常浅淡）主**气血两虚，阳虚，或寒证**。",
+      "ground_truth": "气血两虚，阳虚，或寒证。",
+      "expected_doc": "中医诊断学舌诊",
+      "retrieved_doc_ids": [
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "针灸学足三里",
+        "中医诊断学舌诊",
+        "金匮要略痰饮",
+        "中医诊断学舌诊",
+        "金匮要略痰饮",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q026",
+      "category": "教材",
+      "question": "黄苔一般主什么证？",
+      "answer": "根据上下文，黄苔主**里证、热证**；若苔黄厚腻，多为**湿热或痰热内蕴**。",
+      "ground_truth": "里证、热证。",
+      "expected_doc": "中医诊断学舌诊",
+      "retrieved_doc_ids": [
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "针灸学足三里",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q027",
+      "category": "教材",
+      "question": "正常舌象是什么样的？",
+      "answer": "正常舌象为：淡红舌，薄白苔。舌体柔软灵活，苔薄白均匀，干湿适中。",
+      "ground_truth": "淡红舌，薄白苔。",
+      "expected_doc": "中医诊断学舌诊",
+      "retrieved_doc_ids": [
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "温病学卫气营血",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q028",
+      "category": "教材",
+      "question": "足三里穴的定位在哪里？",
+      "answer": "根据给定上下文，未提及足三里穴的定位。",
+      "ground_truth": "犊鼻下3寸，距胫骨前缘一横指。",
+      "expected_doc": "针灸学足三里",
+      "retrieved_doc_ids": [
+        "针灸学足三里",
+        "温病学卫气营血",
+        "case_005",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q029",
+      "category": "教材",
+      "question": "足三里穴的主要功效是什么？",
+      "answer": "根据给定上下文，足三里穴的主要功效是**培土止泻**（或用于调理脾胃）。",
+      "ground_truth": "健脾和胃，扶正培元，通经活络。",
+      "expected_doc": "针灸学足三里",
+      "retrieved_doc_ids": [
+        "针灸学足三里",
+        "温病学卫气营血",
+        "中药学解表药",
+        "case_005"
+      ],
+      "faithfulness": 0.5,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q030",
+      "category": "教材",
+      "question": "内关穴主治哪些症状？",
+      "answer": "根据给定上下文，未提及内关穴的主治症状。",
+      "ground_truth": "心痛，心悸，胸闷，胃痛，呕吐，失眠。",
+      "expected_doc": "针灸学足三里",
+      "retrieved_doc_ids": [
+        "针灸学足三里",
+        "中医诊断学舌诊",
+        "黄帝内经阴阳",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q031",
+      "category": "医案",
+      "question": "阳明腑实便秘医案用了什么方剂？",
+      "answer": "大承气汤（后续以调胃承气汤减量善后）。",
+      "ground_truth": "大承气汤。",
+      "expected_doc": "阳明腑实医案",
+      "retrieved_doc_ids": [
+        "case_003",
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "本草纲目人参",
+        "case_005",
+        "方剂学清热剂"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q032",
+      "category": "医案",
+      "question": "阳明腑实医案的辨证要点是什么？",
+      "answer": "根据上下文，阳明腑实的辨证要点是：**腹满硬痛、潮热、苔燥、脉实**。",
+      "ground_truth": "日晡潮热，腹满硬痛拒按，便秘，舌红苔黄厚燥，脉沉实。",
+      "expected_doc": "阳明腑实医案",
+      "retrieved_doc_ids": [
+        "case_003",
+        "伤寒论阳明病",
+        "温病学卫气营血",
+        "伤寒论阳明病",
+        "黄帝内经阴阳",
+        "中药学解表药",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.75,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q033",
+      "category": "医案",
+      "question": "温病气分高热医案为何忌辛温发汗？",
+      "answer": "因为温病气分高热时里热炽盛、津液已受损，而辛温发汗药发汗力强，误用会过汗伤阴（津液），导致热势更盛。",
+      "ground_truth": "温热入气分，里热炽盛，辛温发汗会使热势更盛。",
+      "expected_doc": "温病高热医案",
+      "retrieved_doc_ids": [
+        "case_004",
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "中药学解表药",
+        "case_001",
+        "方剂学清热剂"
+      ],
+      "faithfulness": 0.8333,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q034",
+      "category": "医案",
+      "question": "温病高热医案使用何方？",
+      "answer": "白虎汤加减（白虎汤加竹叶）。",
+      "ground_truth": "白虎汤加竹叶。",
+      "expected_doc": "温病高热医案",
+      "retrieved_doc_ids": [
+        "case_004",
+        "温病学卫气营血",
+        "方剂学清热剂",
+        "case_003",
+        "方剂学清热剂"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q035",
+      "category": "医案",
+      "question": "脾虚泄泻医案的主方是什么？",
+      "answer": "脾虚泄泻医案的主方是**参苓白术散**（加减）。",
+      "ground_truth": "参苓白术散加减。",
+      "expected_doc": "脾虚泄泻医案",
+      "retrieved_doc_ids": [
+        "case_005",
+        "case_003",
+        "case_002",
+        "温病学卫气营血",
+        "伤寒论阳明病",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q036",
+      "category": "医案",
+      "question": "脾虚泄泻医案配合什么灸法？",
+      "answer": "根据上下文，脾虚泄泻医案配合的灸法是**艾灸足三里**。",
+      "ground_truth": "艾灸足三里。",
+      "expected_doc": "脾虚泄泻医案",
+      "retrieved_doc_ids": [
+        "case_005",
+        "case_003",
+        "case_002",
+        "针灸学足三里",
+        "伤寒论阳明病",
+        "伤寒论太阳病",
+        "伤寒论阳明病",
+        "case_004"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q037",
+      "category": "医案",
+      "question": "血瘀痛经医案的治法是什么？",
+      "answer": "疏肝理气，活血化瘀。",
+      "ground_truth": "疏肝理气，活血化瘀。",
+      "expected_doc": "血瘀痛经医案",
+      "retrieved_doc_ids": [
+        "case_006",
+        "温病学卫气营血",
+        "中医诊断学舌诊",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q038",
+      "category": "医案",
+      "question": "血瘀痛经有哪些典型舌脉表现？",
+      "answer": "根据给定上下文，血瘀痛经的典型舌脉表现为：**舌紫暗有瘀点（或舌紫、舌色青紫），脉涩**。",
+      "ground_truth": "舌紫暗有瘀点，脉涩；经色紫暗有块。",
+      "expected_doc": "血瘀痛经医案",
+      "retrieved_doc_ids": [
+        "case_006",
+        "中医诊断学舌诊",
+        "伤寒论太阳病",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q039",
+      "category": "教材",
+      "question": "血分证有哪些表现？",
+      "answer": "根据给定上下文，未提及血分证的表现。",
+      "ground_truth": "身热夜甚，躁扰昏狂，斑疹透露，吐血衄血，舌深绛，脉细数。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "case_006",
+        "case_004",
+        "case_002"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q040",
+      "category": "教材",
+      "question": "桂枝的功效是什么？",
+      "answer": "根据给定上下文，未提及桂枝的具体功效。",
+      "ground_truth": "发汗解肌，温通经脉，助阳化气。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "温病学卫气营血"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q041",
+      "category": "教材",
+      "question": "菊花的功效有哪些？",
+      "answer": "根据给定上下文，未提及菊花的功效。",
+      "ground_truth": "疏散风热，平肝明目，清热解毒。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "伤寒论太阳病",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q042",
+      "category": "古籍",
+      "question": "痰饮与水肿如何鉴别？",
+      "answer": "根据上下文，痰饮与水肿的鉴别如下：\n\n1. **病位与主要表现**：痰饮病位多在胸膈、心下、胁下；水肿则以面目四肢肿为要。\n2. **伴随症状**：痰饮停于心下则见心悸，阻于胸膈则见咳喘痰多。",
+      "ground_truth": "痰饮病位多在胸膈、心下、胁下；水肿以面目四肢肿为要。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "金匮要略痰饮",
+        "case_002",
+        "中医诊断学舌诊",
+        "金匮要略痰饮",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q043",
+      "category": "古籍",
+      "question": "形不足者如何治？",
+      "answer": "温之以气。",
+      "ground_truth": "温之以气。",
+      "expected_doc": "黄帝内经阴阳",
+      "retrieved_doc_ids": [
+        "黄帝内经阴阳",
+        "金匮要略痰饮",
+        "本草纲目人参",
+        "黄帝内经阴阳",
+        "针灸学足三里",
+        "本草纲目人参",
+        "中医诊断学舌诊",
+        "金匮要略痰饮",
+        "中药学解表药"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q044",
+      "category": "教材",
+      "question": "解表药使用有哪些注意事项？",
+      "answer": "根据给定上下文，解表药使用的注意事项包括：\n\n1. **忌妄用攻里**：表证未解不可妄用攻里，以免引邪入里。\n2. **特定人群慎用**：解表药多辛散、发汗力强，表虚自汗、阴虚盗汗、失血者慎用。\n3. **中病即止**：不可过汗伤阴。\n4. **辨证使用，不可混用**：有汗者忌麻黄，无汗者忌单用桂枝。",
+      "ground_truth": "表虚自汗、阴虚盗汗、失血者慎用；中病即止，不可过汗伤阴。",
+      "expected_doc": "中药学解表药",
+      "retrieved_doc_ids": [
+        "中药学解表药",
+        "中药学解表药",
+        "方剂学清热剂",
+        "伤寒论太阳病",
+        "方剂学清热剂",
+        "case_006"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q045",
+      "category": "教材",
+      "question": "温病传变的一般规律是什么？",
+      "answer": "温病传变的一般规律是**由浅入深**（即卫气营血传变规律）。",
+      "ground_truth": "一般按卫、气、营、血顺序传变，亦可逆传心包。",
+      "expected_doc": "温病学卫气营血",
+      "retrieved_doc_ids": [
+        "温病学卫气营血",
+        "黄帝内经阴阳",
+        "case_004"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q046",
+      "category": "教材",
+      "question": "紫舌主什么病机？",
+      "answer": "紫舌（舌色青紫）主气血瘀滞，热毒炽盛，或寒凝血瘀。",
+      "ground_truth": "气血瘀滞，热毒炽盛，或寒凝血瘀。",
+      "expected_doc": "中医诊断学舌诊",
+      "retrieved_doc_ids": [
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "针灸学足三里"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q047",
+      "category": "古籍",
+      "question": "承气汤使用应注意什么？",
+      "answer": "根据上下文，承气汤使用应注意：\n1. **中病即止（得通即止）**：不可过下伤正。\n2. **下法不可迟疑**：一旦确诊需及时使用，但通便后即应停止。",
+      "ground_truth": "中病即止，不可过下伤正。",
+      "expected_doc": "伤寒论阳明病",
+      "retrieved_doc_ids": [
+        "伤寒论阳明病",
+        "伤寒论阳明病",
+        "case_003",
+        "金匮要略痰饮",
+        "针灸学足三里",
+        "伤寒论阳明病",
+        "中医诊断学舌诊"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.5833,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q048",
+      "category": "古籍",
+      "question": "五苓散由哪些药物组成？",
+      "answer": "根据给定上下文，未提及五苓散的具体药物组成。",
+      "ground_truth": "猪苓、泽泻、白术、茯苓、桂枝。",
+      "expected_doc": "金匮要略痰饮",
+      "retrieved_doc_ids": [
+        "金匮要略痰饮",
+        "金匮要略痰饮",
+        "本草纲目人参",
+        "针灸学足三里"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q049",
+      "category": "教材",
+      "question": "合谷穴的定位在哪里？",
+      "answer": "根据给定上下文，未提供合谷穴的定位信息。",
+      "ground_truth": "手背第1、2掌骨间，当第二掌骨桡侧的中点处。",
+      "expected_doc": "针灸学足三里",
+      "retrieved_doc_ids": [
+        "针灸学足三里",
+        "温病学卫气营血",
+        "黄帝内经阴阳"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q050",
+      "category": "教材",
+      "question": "清热剂使用的一般禁忌是什么？",
+      "answer": "根据上下文，清热剂使用的一般禁忌包括：\n1. 易伤脾胃，需中病即止，不可久服。\n2. 阳虚发热、阴虚阳亢者不宜滥用。",
+      "ground_truth": "多苦寒易伤脾胃，中病即止；阳虚发热、阴虚阳亢者不宜滥用。",
+      "expected_doc": "方剂学清热剂",
+      "retrieved_doc_ids": [
+        "方剂学清热剂",
+        "方剂学清热剂",
+        "温病学卫气营血",
+        "中药学解表药"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q051",
+      "category": "古籍",
+      "question": "太阳病提纲是什么？",
+      "answer": "根据给定上下文，未提及太阳病提纲的内容。",
+      "ground_truth": "脉浮，头项强痛而恶寒。",
+      "expected_doc": "伤寒论太阳病",
+      "retrieved_doc_ids": [
+        "伤寒论太阳病",
+        "伤寒论太阳病",
+        "温病学卫气营血",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0
+    },
+    {
+      "id": "q052",
+      "category": "古籍",
+      "question": "生晒参与红参有何区别？",
+      "answer": "根据上下文，生晒参与红参的区别在于：生晒参偏补气养阴，而红参温补力强。",
+      "ground_truth": "生晒参偏补气养阴；红参温补力强。",
+      "expected_doc": "本草纲目人参",
+      "retrieved_doc_ids": [
+        "本草纲目人参",
+        "本草纲目人参",
+        "中医诊断学舌诊",
+        "中医诊断学舌诊",
+        "金匮要略痰饮"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q053",
+      "category": "医案",
+      "question": "痰饮心悸医案患者有哪些主要症状？",
+      "answer": "根据上下文，痰饮心悸医案患者的主要症状包括：\n1. **心悸**\n2. **胸闷**\n3. **咳痰清稀**\n4. **形体肥胖**\n\n此外，舌脉表现为：**舌淡苔白滑，脉弦滑**。",
+      "ground_truth": "心悸胸闷，咳痰清稀，舌淡苔白滑，脉弦滑。",
+      "expected_doc": "痰饮心悸医案",
+      "retrieved_doc_ids": [
+        "case_002",
+        "金匮要略痰饮",
+        "金匮要略痰饮",
+        "伤寒论太阳病",
+        "中药学解表药",
+        "case_006"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q054",
+      "category": "医案",
+      "question": "膈下逐瘀汤适用于什么痛经类型？",
+      "answer": "根据给定上下文，膈下逐瘀汤适用于**气滞血瘀型**（或血瘀）痛经。",
+      "ground_truth": "气滞血瘀型痛经，经色紫暗有块，舌紫暗。",
+      "expected_doc": "血瘀痛经医案",
+      "retrieved_doc_ids": [
+        "case_006",
+        "伤寒论阳明病",
+        "方剂学清热剂",
+        "伤寒论阳明病"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "q055",
+      "category": "教材",
+      "question": "针灸孕妇应注意什么？",
+      "answer": "孕妇慎刺合谷、三阴交等穴。体虚者手法宜轻，可配合灸法。",
+      "ground_truth": "孕妇慎刺合谷、三阴交等穴。",
+      "expected_doc": "针灸学足三里",
+      "retrieved_doc_ids": [
+        "针灸学足三里",
+        "中医诊断学舌诊",
+        "金匮要略痰饮",
+        "黄帝内经阴阳",
+        "金匮要略痰饮",
+        "本草纲目人参"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    }
+  ]
+}

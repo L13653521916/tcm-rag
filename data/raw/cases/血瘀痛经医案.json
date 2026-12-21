@@ -1,0 +1,29 @@
+{
+  "doc_id": "case_006",
+  "title": "血瘀痛经医案",
+  "category": "医案",
+  "source": "临证医案选",
+  "patient": {
+    "gender": "女",
+    "age": 26,
+    "chief_complaint": "经行腹痛两年"
+  },
+  "history": "经期小腹刺痛拒按，经色紫暗有块，块下痛减，舌紫暗有瘀点，脉涩。平素情绪抑郁。",
+  "diagnosis": "气滞血瘀，冲任失调",
+  "analysis": "肝气郁结，血行不畅，经行瘀阻则痛。治宜疏肝理气，活血化瘀。",
+  "prescription": {
+    "formula": "膈下逐瘀汤加减",
+    "herbs": [
+      {"name": "五灵脂", "dose": "6g"},
+      {"name": "当归", "dose": "10g"},
+      {"name": "川芎", "dose": "6g"},
+      {"name": "桃仁", "dose": "9g"},
+      {"name": "红花", "dose": "6g"},
+      {"name": "延胡索", "dose": "9g"},
+      {"name": "香附", "dose": "9g"},
+      {"name": "乌药", "dose": "6g"}
+    ]
+  },
+  "outcome": "经前服药三剂，本次痛经明显减轻，血块减少。",
+  "lesson": "痛经有瘀必辨经色紫暗、舌紫、脉涩。不可一见痛即温经，须分虚实寒热。"
+}
